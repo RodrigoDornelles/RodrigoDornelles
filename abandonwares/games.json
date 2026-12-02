@@ -40,5 +40,11 @@
     "url": "cybergamba/CodenameMadruga.zip",
     "banner": "banners/codenamemadruga.png",
     "tags": []
+  },
+  {
+    "title": "Fainou Faiti",
+    "url": "cybergamba/FainouFaiti.zip",
+    "banner": "banners/fainoufaiti.png",
+    "tags": ["multiplayer"]
   }
 ]
