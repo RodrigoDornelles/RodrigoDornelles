@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Street Chaves",
+    "url": "cybergamba/StreetChaves_1.5A.rar",
+    "banner": "banners/streetchaves.png",
+    "tags": ["multiplayer"]
+  },
+  {
+    "title": "Chaves Arena",
+    "url": "cybergamba/ChavesArena.zip",
+    "banner": "banners/chavesarena_v1.png",
+    "tags": ["multiplayer", "3d"]
+  },
+  {
+    "title": "Madruga World",
+    "url": "cybergamba/MadrugaWorld.rar",
+    "banner": "banners/madrugaworld.png",
+    "tags": []
+  },
+  {
+    "title": "Madruga Goes Home",
+    "url": "cybergamba/MadrugaHome.rar",
+    "banner": "banners/madrugahome.png",
+    "tags": []
+  },
+  {
+    "title": "Highway Crossing Madruga",
+    "url": "cybergamba/HighwayMadruga.rar",
+    "banner": "banners/highwaymadruga.png",
+    "tags": []
+  },
+  {
+    "title": "Madruga from Mars",
+    "url": "cybergamba/MadrugaMars.rar",
+    "banner": "banners/madrugamars.png",
+    "tags": []
+  },
+  {
+    "title": "Codename Madruga",
+    "url": "cybergamba/CodenameMadruga.zip",
+    "banner": "banners/codenamemadruga.png",
+    "tags": []
+  }
+]
